@@ -173,6 +173,15 @@ do
   -- instead raise a dialog asking if you wish to save the current file(s)
   -- See `:help 'confirm'`
   vim.o.confirm = true
+
+  -- makes the tab button place space characters
+  vim.opt.expandtab = true
+
+  -- sets the number of spaces the tab button places
+  vim.opt.tabstop = 2
+
+  -- sets the number of spaces to use for each step of (auto)indent
+  vim.opt.shiftwidth = 2
 end
 
 -- ============================================================
