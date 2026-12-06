@@ -995,6 +995,30 @@ do
     -- Shows a signature help window while you type arguments for a function
     signature = { enabled = true },
   })
+
+  -- [[ Copilot Autocomplete ]]
+  vim.pack.add({ { src = "https://github.com/zbirenbaum/copilot.lua" } })
+  require("copilot").setup({
+    panel = {
+      enabled = false,
+    },
+
+    suggestion = {
+      enabled = true,
+      auto_trigger = true,
+      hide_during_completion = true,
+      debounce = 150,
+
+      keymap = {
+        accept = "<C-l>",
+        accept_line = "<C-k>",
+        accept_word = false,
+        next = "<M-]>",
+        prev = "<M-[>",
+        dismiss = "<C-]>",
+      },
+    },
+  })
 end
 
 -- ============================================================
