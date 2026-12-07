@@ -182,6 +182,15 @@ do
 
   -- sets the number of spaces to use for each step of (auto)indent
   vim.opt.shiftwidth = 4
+
+  -- disables line wrapping so lines extend off-screen
+  vim.opt.wrap = true
+
+  -- scroll horizontally 1 column at a time instead of jumping
+  vim.opt.sidescroll = 1
+
+  -- keep 8 columns of context visible to the left/right of the cursor
+  vim.opt.sidescrolloff = 8
 end
 
 -- ============================================================
@@ -264,6 +273,9 @@ do
       vim.hl.on_yank()
     end,
   })
+
+  -- toggle text wrapping using <leader>w
+  vim.keymap.set("n", "<leader>w", "<cmd>set wrap!<CR>", { desc = "Toggle text wrap" })
 end
 
 -- ============================================================
