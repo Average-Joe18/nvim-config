@@ -178,10 +178,10 @@ do
   vim.opt.expandtab = true
 
   -- sets the number of spaces the tab button places
-  vim.opt.tabstop = 4
+  vim.opt.tabstop = 2
 
   -- sets the number of spaces to use for each step of (auto)indent
-  vim.opt.shiftwidth = 4
+  vim.opt.shiftwidth = 2
 
   -- disables line wrapping so lines extend off-screen
   vim.opt.wrap = true
